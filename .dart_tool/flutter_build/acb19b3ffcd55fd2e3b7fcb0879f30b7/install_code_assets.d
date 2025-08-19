@@ -1,0 +1,1 @@
+ /Users/luizgustavofalquetobaptista/Documents/projects/Flutter\ Experience/AppFilmes/projeto/cinebox/.dart_tool/flutter_build/acb19b3ffcd55fd2e3b7fcb0879f30b7/native_assets.json: 
